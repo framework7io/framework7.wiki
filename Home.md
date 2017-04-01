@@ -1,1 +1,1 @@
-[Framework7 Documentation](framework7.io/docs/)
+[Framework7 Documentation](http://framework7.io/docs/)
