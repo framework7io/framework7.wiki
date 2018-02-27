@@ -6,7 +6,7 @@ Framework 7 is a _free and open source framework_. Framework 7 is a **mobile HTM
 The history of framework 7 is not very old. Its first version was released in 2014. The latest version i.e. 2.0.10 was released in February 2018.
 
 ## Features of Framework7:
-	Framework 7 has following features:
+### Features:
 1.	**Easy to Use :**
 
 It’s almost a fun using Framework 7. Designing a mobile application using Framework 7 is as easy as creating a website. It gives the user a freedom to use HTML code with the linkage of CSS and JavaScript files. Its syntax is almost similar to JQuery. It doesn’t force the user to create custom tags or JSON Objects.
@@ -23,7 +23,7 @@ It is an IOS specific framework as it provides IOS like UI interaction (it also 
 
 Its material theme is quite classic as it is built upon Google material design specification to bring pixel perfect design. 
 	
-## Some other features are:
+### Other features:
 1.	High performance animation. 
 2.	High page animation. 
 3.	Clear JS API.
@@ -31,7 +31,7 @@ Its material theme is quite classic as it is built upon Google material design s
 5.	Responsive. 
 6.	Fully dynamic. 
 
-## Advantages of framework7:
+### Advantages:
 The main advantages of framework 7 are:
 1.	Framework 7 gives you freedom to create IOS and android apps just by using HTML, CSS and JS.
 2.	Its syntax is very much similar to JQuery. 
@@ -40,9 +40,7 @@ The main advantages of framework 7 are:
 5.	It can be used with other frameworks like angular and react. 
 
 
-## Framework7 Disadvantages:
+### Disadvantages:
 Well, finding disadvantages in a well formed framework like framework 7 is not a very easy task but you can find some like followings:
 1.	Framework 7 was built around the Apple environment that’s why themes might didn’t look well on android devices. Within v2 the **material** theme has bee much improved.
 2.	There are only two themes; IOS and android. But framework 7 still runs in *most* browsers (Excluding IE).
-
-
