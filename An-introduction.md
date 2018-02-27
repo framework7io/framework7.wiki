@@ -13,7 +13,7 @@ It’s almost fun using Framework 7. Designing a mobile application using Framew
 
 2.	**UI Components:**
 
-Framework 7 provides ready to use UI elements and widgets like modals, popup and others. [see here](https://framework7.io/docs/).
+Framework 7 provides ready to use UI elements and widgets like modals, popup and others. [See here](https://framework7.io/docs/).
 
 3.	**IOS specific:**
 
@@ -44,12 +44,3 @@ The main advantages of framework 7 are:
 Well, finding disadvantages in a well formed framework like framework 7 is not a very easy task but you can find some like followings:
 1.	Framework 7 was built around the Apple environment that’s why themes might not look as good on android devices. Within v2 the **material** theme has been much improved.
 2.	There are only two themes; IOS and android. But framework 7 still runs in *most* browsers (Excluding IE).
-***
-
-***
-
-***
-
-***
-
-***
