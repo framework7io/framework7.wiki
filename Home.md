@@ -1,4 +1,4 @@
-# Getting Started with [Framework 7](https://framework7.io/) 
+# An introduction to [Framework 7](https://framework7.io/) 
 Framework 7 is a **free and open source framework**. Framework 7 is a **mobile HTML framework** which can be used to develop mobile or web applications with the feel of android or IOS. It gives you freedom to create mobile applications for android and IOS by using HTML, CSS and JavaScript in combination. It is provided by iDangero.us which is **authored by Vladimir Kharlampidi**.
 
 ## History of Framework7
