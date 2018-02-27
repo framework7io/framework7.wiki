@@ -1,8 +1,9 @@
-Getting Started with [Framework7 tutorial](https://framework7.io/tutorials/) is a _free and open source framework_. Framework 7 is a **mobile html framework** which can be used to develop mobile or web applications with the feel of android or IOS. It gives you freedom to create mobile applications for android and IOS by using Html, CSS and JavaScript in combination. It is provided by iDangero.us which is **authored by Vladimir Kharlampidi**.
+# Getting Started with [Framework 7](https://framework7.io/) 
+Framework 7 is a _free and open source framework_. Framework 7 is a **mobile HTML framework** which can be used to develop mobile or web applications with the feel of android or IOS. It gives you freedom to create mobile applications for android and IOS by using HTML, CSS and JavaScript in combination. It is provided by iDangero.us which is **authored by Vladimir Kharlampidi**.
 
-[History of Framework7](https://www.javatpoint.com/what-is-framework7)
+## History of Framework7
 
-The history of framework 7 is not very older. Its first version was released in 2014. The latest version i.e. 2.0.10 was released in February 2018.
+The history of framework 7 is not very old. Its first version was released in 2014. The latest version i.e. 2.0.10 was released in February 2018.
 
 ## Features of Framework7:
 	Framework 7 has following features:
